@@ -107,6 +107,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | [3875-construct-uniform-parity-array-i](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3895-count-digit-appearances](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -222,6 +223,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | [3871-count-commas-in-range-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3895-count-digit-appearances](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
