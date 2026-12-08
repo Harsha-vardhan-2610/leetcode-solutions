@@ -66,6 +66,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2256-minimum-average-difference](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -328,6 +329,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2256-minimum-average-difference](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
