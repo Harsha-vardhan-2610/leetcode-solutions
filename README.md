@@ -381,6 +381,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | [0022-generate-parentheses](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
+| [0709-to-lower-case](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
