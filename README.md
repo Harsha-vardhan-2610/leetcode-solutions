@@ -157,6 +157,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1720-decode-xored-array](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1720-decode-xored-array) |
@@ -196,6 +197,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -521,6 +523,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
 |  |
@@ -543,4 +546,8 @@ Improve problem-solving skills and prepare for software engineering interviews.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
