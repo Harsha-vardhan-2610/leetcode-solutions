@@ -530,6 +530,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 |  |
 | ------- |
 | [0938-range-sum-of-bst](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -543,6 +544,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 |  |
 | ------- |
 | [0938-range-sum-of-bst](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Design
 |  |
 | ------- |
