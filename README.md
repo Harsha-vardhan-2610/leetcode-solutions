@@ -345,6 +345,7 @@ Improve problem-solving skills and prepare for software engineering interviews.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -566,4 +567,8 @@ Improve problem-solving skills and prepare for software engineering interviews.
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Harsha-vardhan-2610/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
